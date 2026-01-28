@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# React
+.env
+.env.local
+.env.production
+build/
+
+# Laravel
+/vendor/
+/.env
+/storage/*.key
+/public/storage
+
+# OS
+.DS_Store
+Thumbs.db
